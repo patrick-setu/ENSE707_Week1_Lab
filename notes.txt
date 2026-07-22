@@ -1,0 +1,44 @@
+Activity 1
+1. Why does regular committing support software quality?
+Makes it easier to track changes and see points where bugs were introduced. The version can be reverted much easier if needed as well.
+
+2. How can Git history provide evidence of individual progress?
+The git history tracks the author of the commit along with other details of the changes making it much easier to see how much each individual contributes over time.
+
+Activity 3
+1. What happens if the opening balance is negative?
+It throws argumentexception and doesn't make the object.
+
+2. What happens if a deposit amount is negative?
+Another argumentexception and no change to balance.
+
+3. What happens if a withdrawal amount is greater than the balance?
+No withdrawal and change to balance, returning false.
+
+4. Is the transaction fee calculation clearly documented?
+No. There are no details explaining why it is as it is.
+
+5. Is the class easy to test?
+Yes because it has clear inputs and expected outputs. 
+
+6. What functional requirements are missing?
+Some examples could be account number, transaction history, extra functions such as transferring between accounts or making different accounts.
+
+7. What non-functional quality attributes are relevant?
+Some important ones are testability, usability, and reliability.
+
+Activity 4
+QA vs QC
+Quality assurance refers to a set of activities focused on preventing defects through specific processes when making the artefacts meanwhile quality control refers to identifying defects in the made artefacts. QA occurs during the development lifecycle and examples include defined coding standards, test strategies, and reviewing requirements. QC occurs after development and checks if the product meets expectations. Examples include manual or automated testing, inspection, and retesting.
+
+Writing coding standards for money calculations - QA prevents errors
+Running unit tests for withdrawal behaviour - QC checks withdrawal behaviour
+Reviewing requirements for ambiguity - QA prevents defects
+Testing negative deposit input - QC runs tests for invalid inputs
+Analysing repeated transaction defects - QA prevents similar errors
+Reporting a failed test case - QC identifies defect
+Creating a checklist for financial validation rules - QA prevents missing validation rules
+Retesting after fixing withdrawal logic - QC retesting if the fix works
+
+Discussion question
+Writing tests are not enough to guarantee quality because they only check scenarios that have been considered. Other test cases might have been missed e.g. a test could confirm working withdrawals but not detect the withdrawal rules were misunderstood.
