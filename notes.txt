@@ -42,3 +42,22 @@ Retesting after fixing withdrawal logic - QC retesting if the fix works
 
 Discussion question
 Writing tests are not enough to guarantee quality because they only check scenarios that have been considered. Other test cases might have been missed e.g. a test could confirm working withdrawals but not detect the withdrawal rules were misunderstood.
+
+Quality Improvement Discussion
+All quality attributes were improved after the code was improved.
+
+Activity 9
+1. Who are the stakeholders for this small banking system?
+The developers, users, the bank.
+2. What does quality mean to each stakeholder?
+It differs based on the requirements of the stakeholder as they have different needs.
+3. Which defects were detected through testing?
+Several defects like invalid deposit handling or withdrawal behaviour.
+4. Which defects could have been prevented through QA activities?
+Most of the banking action defects could be prevented through QA activities like clear requirements and also adding validation checklists.
+5. How did Copilot help?
+It created suggestions for actions that could be taken such as code that can be implemented onto existing code or how to go about it.
+6. What Copilot suggestion did you reject or modify, and why?
+I modified the Copilot suggestion for tests to be added because they did not fit what I needed
+7. What is the difference between QA and QC in this lab?
+QA was used to check and validate the coding standards and review the requirements while making the class, QC was used to run tests and identify for any defects at the end in the project.
